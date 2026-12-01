@@ -16,7 +16,7 @@ The project focuses on modeling, analyzing, and simulating the classical 6-DOF *
 ---
 
 ## Project Structure
-TRIPLE_BACKTICKtext
+```text
 puma560-modern-robotics/
 ├── src/
 │   ├── robot_params.py         # PUMA 560 link dimensions, M matrix, and screw axes
@@ -30,7 +30,7 @@ puma560-modern-robotics/
 ├── results/                    # Output plots and 3-minute demo video
 ├── main.py                     # Main execution script
 └── requirements.txt            # Python dependencies
-TRIPLE_BACKTICK
+```
 
 ---
 
