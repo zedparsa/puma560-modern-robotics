@@ -60,6 +60,7 @@ puma560-modern-robotics/
 | **5. Paper & Presentation** | Paper review (Yoshikawa, 1985) & presentation slides | [Member 4] |
 | **6. Report & Demo Video** | Final PDF report, flowcharts, & 3-min demo video | [Member 5] |
 ---
+i am bariiii
 
 ## References
 1. K. M. Lynch and F. C. Park, *Modern Robotics: Mechanics, Planning, and Control*, Cambridge University Press, 2017.
