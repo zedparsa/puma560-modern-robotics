@@ -51,15 +51,14 @@ TRIPLE_BACKTICK
 ---
 
 ## Team & Task Distribution
-| Module | Responsibility | Assignee | Status |
-| :--- | :--- | :--- | :---: |
-| **1. Implementation & Simulation** | Core Python modules & PyBullet simulation | `@zedparsa` | 🚧 |
-| **2. IK & Statics Theory** | Inverse kinematics & static torque analysis | `@zedparsa` | 🚧 |
-| **3. Forward Kinematics** | PUMA 560 geometry, $M$ matrix, & PoE screw axes | [Member 2] | ⏳ |
-| **4. Jacobian & Singularities** | Jacobian derivation, singularities, & ellipsoid theory | [Member 3] | ⏳ |
-| **5. Paper & Presentation** | Paper review (Yoshikawa, 1985) & presentation slides | [Member 4] | ⏳ |
-| **6. Report & Demo Video** | Final PDF report, flowcharts, & 3-min demo video | [Member 5] | ⏳ |
-
+| Module | Responsibility | Assignee |
+| :--- | :--- | :--- |
+| **1. Implementation & Simulation** | Core Python modules & PyBullet simulation | BACKTICK@zedparsaBACKTICK |
+| **2. IK & Statics Theory** | Inverse kinematics & static torque analysis | BACKTICK@zedparsaBACKTICK |
+| **3. Forward Kinematics** | PUMA 560 geometry, $M$ matrix, & PoE screw axes | [Member 2] |
+| **4. Jacobian & Singularities** | Jacobian derivation, singularities, & ellipsoid theory | [Member 3] |
+| **5. Paper & Presentation** | Paper review (Yoshikawa, 1985) & presentation slides | [Member 4] |
+| **6. Report & Demo Video** | Final PDF report, flowcharts, & 3-min demo video | [Member 5] |
 ---
 
 ## References
